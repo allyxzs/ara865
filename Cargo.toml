@@ -1,0 +1,18 @@
+[package]
+name = "ara865"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 865 Sound Design — síntese local de efeitos sonoros em Rust, sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara865"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara865"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
